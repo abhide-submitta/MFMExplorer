@@ -15405,5 +15405,27 @@
     "fallback_description": null,
     "is_special": false,
     "tags": []
+  },
+  {
+    "id": "7dbd00619f8e",
+    "episode_number": 890,
+    "title": "We brought a business idea machine on the podcast",
+    "date": "Wed, 09 Dec 2026 11:49:00 -0000",
+    "url": "",
+    "show_notes": "00:00 The economics of board games\n13:05 How to make a breakout game\n17:25 The monthly newspaper\n19:05 The economics of a $4M side hustle\n24:35 Idea: Toll/tax scam detector\n27:40 Idea: AARP for moms\n32:05 Idea: Baby Bets\n33:35 Idea: Scholastic Book Fair, but for games\n42:55 Idea: Book singalong\n51:20 Fun product, fun life?\n55:20 The future of SaaS is souvenirs\n1:02:05 What deserves its own Super Bowl?",
+    "fallback_description": null,
+    "is_special": false,
+    "tags": []
+  },
+  {
+    "id": "1fcef8747097",
+    "episode_number": 891,
+    "title": "Is AI coming for me and the boys?",
+    "date": "Fri, 11 Dec 2026 11:00:00 -0000",
+    "url": "",
+    "show_notes": "00:00 Heyyyy\n04:18 Andon Labs\n06:54 SSA (self-sustaining agents)\n08:53 Make Me a Million\n10:07 Slowly, slowly, then all at once\n10:09 Sam built an app\n12:48 The real world is the ultimate eval\n14:22 The best Replit ad we’ve ever seen\n15:52 Idea: Flimsy apps!\n21:08 The business of Elf on the Shelf\n34:50 Camel, lion, child philosophy\n36:55 Getting ahead vs. coming alive\n43:50 Wisdom from the Calvin and Hobbes creator",
+    "fallback_description": null,
+    "is_special": false,
+    "tags": []
   }
 ]
