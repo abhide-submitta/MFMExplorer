@@ -15427,5 +15427,55 @@
     "fallback_description": null,
     "is_special": false,
     "tags": []
+  },
+  {
+    "id": "90fb84ac7fba",
+    "episode_number": 892,
+    "title": "The marketing strategy of the business that makes $2.7M per day",
+    "date": "Wed, 16 Dec 2026 11:00:00 -0000",
+    "url": "",
+    "show_notes": "00:00 How Stake became the biggest online casino\n11:04 How to make $100M from a weird discovery\n22:39 The checkered past of Andrew Carnegie\n24:53 Elon Musk’s giveaway\n26:24 Buffett’s complaint box\n32:20 Alfred Nobel’s obituary changed his life\n36:10 Buffett’s biography\n38:05 Elon Musk’s biography\n39:35 Micro parenting experiments\n44:34 Japan’s Warren Buffett lives off coupons",
+    "fallback_description": null,
+    "is_special": false,
+    "tags": [
+      "guest-interview",
+      "marketing-and-growth",
+      "scaling-ops",
+      "ecommerce-and-dtc"
+    ]
+  },
+  {
+    "id": "8fd35a6b7dc4",
+    "episode_number": 893,
+    "title": "I interviewed the most transparent founder ever (and he revealed his bank balance)",
+    "date": "Fri, 18 Dec 2026 11:44:00 -0000",
+    "url": "",
+    "show_notes": "00:00 The numbers\n05:05 I wanted to be rich\n09:05 Does $10M change your life?\n10:10 Why sell?\n16:15 Guillaume’s OS\n21:45 Guillaume breaks down his liquid portfolio\n25:25 The advantage of being rich while investing\n30:15 $$$ milestones\n31:20 Early hustle\n33:15 Retaining 47% ownership\n35:05 Beefing with Sam Altman\n40:15 IDEA: Lab-grown gold\n44:45 IDEA: Voluntary suffering\n52:25 IDEA: The successor of the book\n57:50 Being a bad first-time CEO\n1:02:35 Hiring a CEO",
+    "fallback_description": null,
+    "is_special": false,
+    "tags": [
+      "guest-interview",
+      "exit-or-acquisition",
+      "money-mindset-personal-wealth",
+      "hiring-and-team",
+      "founder-mental-health"
+    ]
+  },
+  {
+    "id": "f3aed3cb7c97",
+    "episode_number": 894,
+    "title": "7 criminally overlooked ideas from Japan ft. Steph Smith",
+    "date": "Mon, 21 Dec 2026 12:17:00 -0000",
+    "url": "",
+    "show_notes": "(00:00) Imported business ideas\n(03:09) Coffee sommeliers\n(06:13) Japanese milk\n(15:26) Better chicken\n(17:43) Apple tasting\n(19:58) Matcha shop run by seniors\n(25:58) Akiya: Japan’s $5K homes\n(31:55) The best trends Steph has ever spotted\n(36:05) Forest bathing\n(37:06) Hiba wood\n(39:56) Kei trucks\n(43:58) Pillow optimization\n(45:09) The Japanese philosophy of business",
+    "fallback_description": null,
+    "is_special": false,
+    "tags": [
+      "idea-brainstorm",
+      "ecommerce-and-dtc",
+      "blue-collar-and-local-services",
+      "real-estate",
+      "guest-interview"
+    ]
   }
 ]
